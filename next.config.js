@@ -8,8 +8,8 @@ const nextConfig = {
     unoptimized: true,
   },
   ...(isProd && {
-    basePath: '/PersonalWebsite',
-    assetPrefix: '/PersonalWebsite/',
+    basePath: '/DS200-PersonalWebsite',
+    assetPrefix: '/DS200-PersonalWebsite/',
   }),
 }
 
