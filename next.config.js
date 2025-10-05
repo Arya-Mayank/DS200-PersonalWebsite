@@ -1,12 +1,16 @@
 /** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === 'production'
+
 const nextConfig = {
   output: 'export',
   trailingSlash: true,
   images: {
     unoptimized: true,
   },
-  basePath: process.env.NODE_ENV === 'production' ? '/PersonalWebsite' : '',
-  assetPrefix: process.env.NODE_ENV === 'production' ? '/PersonalWebsite/' : '',
+  ...(isProd && {
+    basePath: '/PersonalWebsite',
+    assetPrefix: '/PersonalWebsite/',
+  }),
 }
 
 module.exports = nextConfig

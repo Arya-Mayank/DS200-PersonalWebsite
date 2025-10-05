@@ -73,10 +73,15 @@ This guide will walk you through deploying your Next.js portfolio website to Git
 
 ## Step 4: Configure GitHub Actions (Already Done!)
 
-Your project already includes the GitHub Actions workflow file (`.github/workflows/deploy.yml`). This will automatically:
-- Build your Next.js application
-- Generate static files
+Your project already includes the GitHub Actions workflow file (`.github/workflows/deploy.yml`) and the correct Next.js configuration for GitHub Pages. This will automatically:
+- Build your Next.js application with the correct base path
+- Generate static files optimized for GitHub Pages
 - Deploy to GitHub Pages
+
+**Important**: The `next.config.js` is configured to:
+- Use `/PersonalWebsite` as base path only in production
+- Keep local development working normally
+- Generate static export for GitHub Pages
 
 The workflow will trigger automatically when you push to the `main` branch.
 
