@@ -33,6 +33,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="#data-visualization" className="text-gray-300 hover:text-primary transition-colors duration-200">
+                  Data Visualization
+                </a>
+              </li>
+              <li>
                 <a href="#contact" className="text-gray-300 hover:text-primary transition-colors duration-200">
                   Contact
                 </a>

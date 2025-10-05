@@ -5,6 +5,7 @@ import Publications from '@/components/Publications'
 import Talks from '@/components/Talks'
 import Achievements from '@/components/Achievements'
 import Skills from '@/components/Skills'
+import DataVisualization from '@/components/DataVisualization'
 import Contact from '@/components/Contact'
 export default function Page() {
   return (
@@ -16,6 +17,7 @@ export default function Page() {
       <Talks />
       <Achievements />
       <Skills />
+      <DataVisualization />
       <Contact />
     </>
   )
